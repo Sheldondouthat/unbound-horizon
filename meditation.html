@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unbound Horizon — Meditation</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    height: 100%;
+    background: #000;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }
+  .sigil-wrap {
+    animation: spin 240s linear infinite;
+    will-change: transform;
+  }
+  .sigil {
+    display: block;
+    width: min(62vmin, 520px);
+    height: auto;
+    animation: pulse 10s ease-in-out infinite;
+    filter: drop-shadow(0 0 55px rgba(212, 175, 55, 0.35));
+    will-change: transform;
+  }
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50%      { transform: scale(1.06); }
+  }
+  .line {
+    margin-top: 6vmin;
+    color: #d4af37;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(1rem, 2.6vmin, 1.5rem);
+    letter-spacing: 0.35em;
+    text-indent: 0.35em;
+    text-align: center;
+    opacity: 0.9;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .sigil-wrap, .sigil { animation: none; }
+  }
+</style>
+</head>
+<body>
+  <div class="sigil-wrap">
+    <img class="sigil" src="media-generation-omega-sigil-0-1e581229-46ff-4c48-8b8e-67ea1f4eda28.webp" alt="">
+  </div>
+  <p class="line">You already see where this is going.</p>
+</body>
+</html>
